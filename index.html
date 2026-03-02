@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Mop & Broom | Cleaning Services in Fort Worth, TX</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:hidden;max-width:100%;scroll-behavior:smooth}
+body{font-family:'Nunito',sans-serif;color:#0f172a;background:#fff}
+a{text-decoration:none;color:inherit}
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:0 5%;height:68px;display:flex;align-items:center;justify-content:space-between;background:rgba(255,255,255,.97);backdrop-filter:blur(12px);border-bottom:1px solid rgba(14,165,233,.12);box-shadow:0 1px 20px rgba(0,0,0,.05)}
+.nav-logo{font-family:'Nunito',sans-serif;font-size:1.2rem;font-weight:900;color:#0ea5e9}
+.nav-cta{font-family:'Nunito',sans-serif;font-weight:800;font-size:.9rem;background:#0ea5e9;color:#fff;padding:10px 22px;border-radius:50px;transition:background .2s;box-shadow:0 4px 15px rgba(14,165,233,.25)}
+.nav-cta:hover{background:#0284c7}
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:100px 5% 80px;background:linear-gradient(160deg,#e0f2fe 0%,#bae6fd 35%,#f0fdf4 100%);position:relative;overflow:hidden}
+.hero::before{content:'✨';position:absolute;font-size:20rem;opacity:.04;top:-40px;right:-60px;pointer-events:none}
+.hero-tag{display:inline-block;background:rgba(14,165,233,.1);border:2px solid rgba(14,165,233,.2);color:#0284c7;font-size:.75rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:6px 20px;border-radius:50px;margin-bottom:24px}
+.hero h1{font-family:'Nunito',sans-serif;font-size:clamp(2.5rem,7vw,5rem);font-weight:900;color:#0f172a;line-height:1.1;margin-bottom:16px}
+.hero-sub{font-size:clamp(1rem,2.5vw,1.2rem);color:#475569;margin-bottom:40px;max-width:600px;font-weight:600;line-height:1.6}
+.hero-btns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.btn-white{display:inline-block;background:#0ea5e9;color:#fff;font-weight:800;font-size:1rem;padding:16px 34px;border-radius:50px;box-shadow:0 8px 30px rgba(14,165,233,.35);transition:transform .2s,box-shadow .2s}
+.btn-white:hover{transform:translateY(-2px);box-shadow:0 14px 40px rgba(14,165,233,.45)}
+.btn-outline{display:inline-block;background:transparent;color:#0ea5e9;font-weight:800;font-size:1rem;padding:14px 34px;border-radius:50px;border:2px solid #0ea5e9;transition:background .2s,color .2s}
+.btn-outline:hover{background:#0ea5e9;color:#fff}
+.trust-bar{background:#f0fdf4;border-top:2px solid #dcfce7;border-bottom:2px solid #dcfce7;padding:20px 5%;display:flex;justify-content:center;gap:28px;flex-wrap:wrap}
+.trust-item{font-size:.85rem;font-weight:800;color:#166534;display:flex;align-items:center;gap:8px}
+section{padding:88px 5%}
+.alt-section{background:#f0fdf4}
+.container{max-width:1100px;margin:0 auto}
+.eyebrow{font-size:.75rem;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:#0ea5e9;margin-bottom:12px}
+.section-title{font-family:'Nunito',sans-serif;font-size:clamp(1.75rem,4vw,2.75rem);font-weight:900;color:#0f172a;margin-bottom:16px}
+.section-sub{font-size:1.05rem;color:#64748b;margin-bottom:48px;max-width:560px;line-height:1.7;font-weight:600}
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(195px,1fr));gap:20px}
+.svc-card{background:#fff;border-radius:20px;padding:32px 24px;text-align:center;border:2px solid #e0f2fe;box-shadow:0 4px 20px rgba(14,165,233,.08);transition:transform .2s,box-shadow .2s,border-color .2s}
+.svc-card:hover{transform:translateY(-4px);box-shadow:0 12px 32px rgba(14,165,233,.15);border-color:#7dd3fc}
+.svc-icon{font-size:2.5rem;margin-bottom:14px}
+.svc-card h3{font-family:'Nunito',sans-serif;font-size:1rem;font-weight:800;color:#0284c7;margin-bottom:8px}
+.svc-card p{font-size:.88rem;color:#64748b;line-height:1.7;font-weight:600}
+.features-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.feature-box{background:#fff;border-radius:16px;padding:32px;border-left:4px solid #0ea5e9;box-shadow:0 4px 20px rgba(0,0,0,.05)}
+.feature-box h3{font-size:1.05rem;font-weight:800;color:#0f172a;margin-bottom:10px}
+.feature-box p{font-size:.92rem;color:#64748b;line-height:1.7;font-weight:600}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.about-visual{background:linear-gradient(135deg,#0ea5e9,#0284c7);border-radius:24px;padding:52px 36px;text-align:center;color:#fff}
+.about-visual .big-num{font-size:4rem;font-weight:900;margin-bottom:4px}
+.about-visual .big-lbl{font-size:.85rem;font-weight:700;opacity:.85;text-transform:uppercase;letter-spacing:.1em}
+.about-visual-stat{margin-bottom:28px}
+.about-text h2{font-size:2rem;font-weight:900;color:#0f172a;margin-bottom:16px}
+.about-text p{color:#475569;line-height:1.85;margin-bottom:16px;font-weight:600}
+.rev-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+.rev-card{background:#fff;border-radius:16px;padding:32px;box-shadow:0 4px 24px rgba(0,0,0,.06);border-top:3px solid #7dd3fc}
+.rev-stars{color:#0ea5e9;font-size:1.1rem;margin-bottom:14px}
+.rev-card p{color:#334155;line-height:1.75;margin-bottom:16px;font-style:italic;font-weight:600}
+.rev-card strong{color:#0284c7;font-weight:900}
+.cta-section{background:linear-gradient(135deg,#0ea5e9,#0284c7);padding:88px 5%;text-align:center}
+.cta-section h2{font-family:'Nunito',sans-serif;font-size:clamp(2rem,4vw,3rem);font-weight:900;color:#fff;margin-bottom:16px}
+.cta-section p{color:rgba(255,255,255,.9);font-size:1.1rem;margin-bottom:40px;font-weight:600}
+.cta-btn{display:inline-block;background:#fff;color:#0ea5e9;font-weight:900;font-size:1.05rem;padding:18px 40px;border-radius:50px;box-shadow:0 8px 30px rgba(0,0,0,.15);transition:transform .2s}
+.cta-btn:hover{transform:translateY(-2px)}
+footer{background:#0c1e2c;color:rgba(255,255,255,.5);padding:52px 5% 32px;text-align:center}
+.footer-brand{font-family:'Nunito',sans-serif;font-size:1.4rem;font-weight:900;color:#7dd3fc;margin-bottom:12px}
+.footer-info{line-height:2.2;margin-bottom:24px;font-size:.9rem;font-weight:600}
+.footer-bottom{font-size:.78rem;color:rgba(255,255,255,.3);border-top:1px solid rgba(255,255,255,.08);padding-top:20px}
+@media(max-width:768px){.about-grid{grid-template-columns:1fr;gap:40px}}
+@media(max-width:600px){.hero-btns{flex-direction:column;align-items:center}.btn-white,.btn-outline{width:100%;max-width:320px;text-align:center}.trust-bar{gap:14px}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="nav-logo">✨ The Mop & Broom</div>
+  <a href="tel:8176460408" class="nav-cta">📞 (817) 646-0408</a>
+</nav>
+<section class="hero">
+  <div class="hero-tag">Serving Fort Worth, TX</div>
+  <h1>The Mop & Broom</h1>
+  <p class="hero-sub">Professional Cleaning Services in Fort Worth</p>
+  <div class="hero-btns">
+    <a href="tel:8176460408" class="btn-white">✨ Book Your Clean Today</a>
+    <a href="#services" class="btn-outline">See Our Services</a>
+  </div>
+</section>
+<div class="trust-bar">
+  <div class="trust-item">🏠 Bonded &amp; Insured</div>
+  <div class="trust-item">🌿 Eco-Friendly Products</div>
+  <div class="trust-item">👤 Background Checked</div>
+  <div class="trust-item">✅ Satisfaction Guaranteed</div>
+</div>
+<section id="services">
+  <div class="container">
+    <div class="eyebrow">Our Services</div>
+    <h2 class="section-title">What We Clean</h2>
+    <p class="section-sub">Professional, thorough cleaning services for every space in Fort Worth.</p>
+    <div class="svc-grid">
+      <div class="svc-card"><div class="svc-icon">✨</div><h3>Deep Cleaning</h3><p>Top-to-bottom deep clean for homes that need a fresh start.</p></div><div class="svc-card"><div class="svc-icon">🧹</div><h3>Regular Maintenance</h3><p>Weekly or bi-weekly cleaning to keep your home spotless.</p></div><div class="svc-card"><div class="svc-icon">🫧</div><h3>Move In/Move Out</h3><p>Leave your old place perfect — or start fresh in your new one.</p></div><div class="svc-card"><div class="svc-icon">🪣</div><h3>Post-Construction</h3><p>Removing dust, debris, and residue after renovation work.</p></div><div class="svc-card"><div class="svc-icon">🧴</div><h3>Commercial Cleaning</h3><p>Office and business cleaning on your schedule.</p></div><div class="svc-card"><div class="svc-icon">🏠</div><h3>Windows & Appliances</h3><p>Crystal clear windows and sparkling appliances inside and out.</p></div>
+    </div>
+  </div>
+</section>
+<section class="alt-section" id="why-us">
+  <div class="container">
+    <div class="eyebrow">Why Choose Us</div>
+    <h2 class="section-title">The The Mop & Broom Difference</h2>
+    <p class="section-sub">We are not your average cleaning company. Here is what sets us apart.</p>
+    <div class="features-grid">
+      <div class="feature-box"><h3>🌿 Eco-Friendly Only</h3><p>We use products that are safe for your family, pets, and the planet — without sacrificing cleaning power.</p></div>
+      <div class="feature-box"><h3>👤 Vetted Professionals</h3><p>Every team member is background-checked, trained, and held to our high standards on every single visit.</p></div>
+      <div class="feature-box"><h3>✅ Satisfaction Guarantee</h3><p>Not happy with something? We come back and fix it — free of charge. That is our promise.</p></div>
+    </div>
+  </div>
+</section>
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-visual">
+        <div class="about-visual-stat"><div class="big-num">500+</div><div class="big-lbl">Homes Cleaned</div></div>
+        <div class="about-visual-stat"><div class="big-num">100%</div><div class="big-lbl">Satisfaction Rate</div></div>
+        <div class="about-visual-stat"><div class="big-num">5★</div><div class="big-lbl">Average Rating</div></div>
+      </div>
+      <div class="about-text">
+        <div class="eyebrow">About Us</div>
+        <h2>Proudly Serving Fort Worth</h2>
+        <p>The Mop & Broom delivers spotless results to homes and businesses throughout Fort Worth, TX. Our trained, background-checked team uses eco-friendly products and proven methods to leave every space truly clean.</p>
+        <p>We show up on time, communicate clearly, and leave your space looking better than you imagined. That is what we deliver, every single time.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="alt-section" id="reviews">
+  <div class="container">
+    <div class="eyebrow">Happy Customers</div>
+    <h2 class="section-title">What People Are Saying</h2>
+    <div class="rev-grid">
+      <div class="rev-card"><div class="rev-stars">★★★★★</div><p>"I have tried four different cleaning services and nothing compares. My house has literally never been this clean. They pay attention to every detail and it shows."</p><strong>— Jennifer M.</strong></div>
+      <div class="rev-card"><div class="rev-stars">★★★★★</div><p>"Booked for a move-out clean and my landlord said it was the cleanest unit they had ever seen. Got my full deposit back. Worth every penny."</p><strong>— Marcus T.</strong></div>
+      <div class="rev-card"><div class="rev-stars">★★★★★</div><p>"They are so trustworthy I give them a key and leave. Everything is always perfect when I come home. This team is one of the best decisions I have made."</p><strong>— Sarah K.</strong></div>
+    </div>
+  </div>
+</section>
+<div class="cta-section" id="contact">
+  <div class="container">
+    <h2>Your Sparkling Home Awaits ✨</h2>
+    <p>Free estimates. Flexible scheduling. Results you will love.</p>
+    <a href="tel:8176460408" class="cta-btn">📞 Call (817) 646-0408</a>
+  </div>
+</div>
+<footer>
+  <div class="footer-brand">✨ The Mop & Broom</div>
+  <div class="footer-info">📍 Fort Worth, TX &nbsp;|&nbsp; 📞 <a href="tel:8176460408">(817) 646-0408</a></div>
+  <div class="footer-bottom">© 2026 The Mop & Broom. All rights reserved.<br>To unsubscribe from future emails, reply "unsubscribe" to the email you received.<br><span style="opacity:.5">Demo site by Remarketize LLC</span></div>
+</footer>
+</body></html>
